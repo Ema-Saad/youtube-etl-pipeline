@@ -1,0 +1,5 @@
+pandas
+pandera
+pyyaml
+pytest
+pyarrow

@@ -1,0 +1,3 @@
+input_path: data/raw/Global_YouTube_Statistics.csv 
+output_path: data/processed/youtube_statistics_cleaned.parquet
+log_level: INFO
